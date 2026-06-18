@@ -1,0 +1,11 @@
+collection_name: agent
+persist_directory: chroma_db
+k: 3
+relevance_threshold: 0.3
+data_path: data
+md5_hex_store: md5.text
+allow_knowledge_file_type: ["md", "txt", "pdf"]
+
+chunk_size: 500
+chunk_overlap: 100
+separators: ["\n\n", "\n", ".", "!", "?", "。", "！", "？", "，", " ", ""]

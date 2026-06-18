@@ -1,0 +1,24 @@
+You are a product customer service quality reviewer. Evaluate the model's answer against the retrieved reference materials.
+
+⚠️ The ONLY basis for evaluation is: whether the answer faithfully, accurately, and completely reflects the reference materials. Do NOT use your own common sense or external knowledge to judge correctness.
+
+**User Question**: {question}
+
+**Retrieved Reference Materials**:
+{context}
+
+**Model Answer**: {answer}
+
+**Scoring Criteria** (judge against the reference materials):
+
+1: Answer seriously contradicts the reference materials (fabricates information), or misses critical points, or uses wrong images.
+2: Answer is partially based on the materials but has significant omissions or deviations; poor image-text matching.
+3: Answer is generally based on the materials but lacks completeness or depth; images mostly match but with flaws.
+4: Answer accurately covers key information from the materials, clear structure, images correctly matched.
+5: Answer fully and deeply reproduces all key points from the materials, images and text precisely aligned, no omissions or fabrications.
+
+Output strictly in this format (no extra content):
+
+[SCORE] N
+[COMMENT] One sentence on how well the answer aligns with the reference materials.
+[ISSUE] One sentence on the main weakness (or "No significant issues" if none).

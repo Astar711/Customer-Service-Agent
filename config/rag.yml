@@ -1,0 +1,4 @@
+chat_model_name: qwen3.7-max
+multimodal_model_name: qwen3.7-plus
+embedding_model_name: text-embedding-v4
+api_key: sk-ws-H.RPDEHXH.6Jw0.MEUCIH0zM7QqOZ2CJF5llcGGN1uu5t2MgEmZtRIElx-nydJgAiEAm4c5Aaz40LTz28qHDM6boZh-NbM6UXq-trs5C9i3KHQ

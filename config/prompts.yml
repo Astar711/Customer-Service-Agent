@@ -1,0 +1,6 @@
+main_prompt_path: prompts\main_prompt.txt
+rag_summarize_prompt_path: prompts\rag_summarize.txt
+rag_summarize_en_prompt_path: prompts\rag_summarize_en.txt
+rag_fallback_prompt_path: prompts\rag_fallback.txt
+other_prompt_path: prompts\other_prompt.txt
+other_prompt_en_path: prompts\other_prompt_en.txt
